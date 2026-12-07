@@ -18,6 +18,15 @@
       <Platform>x64</Platform>
     </ProjectConfiguration>
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Header\Bayt.h" />
+    <ClInclude Include="src\Header\Bte.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Origin\Bayt.cpp" />
+    <ClCompile Include="src\Origin\Bte.cpp" />
+    <ClCompile Include="src\Origin\Origem.cpp" />
+  </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
