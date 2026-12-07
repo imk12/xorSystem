@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Xor\\x64\\Debug\\Origem.obj",
+            "outputs": [
+                "Xor\\x64\\Debug\\Origem.cpp.obj.dt.module.json",
+                "Xor\\x64\\Debug\\Origem.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
