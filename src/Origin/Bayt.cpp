@@ -1,6 +1,7 @@
 #include <Bte.h>
 #include <Bayt.h>
 #include <array>
+#include <iostream>
 
 using std::array;
 using baytS = array<Bte, 8>;
@@ -24,5 +25,16 @@ void Bayt::add() {
 
 		return;
 	}
+}
+
+void Bayt::set(unsigned short offset, bool state) {
+	if (offset > 7) {
+		std::cout << "Offset maior que tamanho esperado";
+		return;
+	}
+
+	Bte& bte = bayt.at(offset);
+
+	bte.set(state);
 }
 
