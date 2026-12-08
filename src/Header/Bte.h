@@ -10,6 +10,8 @@ public:
 	const bool& get() const;
 
 	void add();
+
+	void set(bool state);
 private:
 	bool bte{};
 };
