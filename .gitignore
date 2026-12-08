@@ -80,4 +80,5 @@ Release/
 *.dt.d
 *.dt.module
 *dt.module.json.command
+*.vcxproj
 
