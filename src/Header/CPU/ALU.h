@@ -3,6 +3,8 @@
 #include <Bayt.h>
 
 namespace ALU {
-	baytS sub(const baytS& a, const baytS& b);
-	baytS add(const baytS& a, const baytS& b);
+	Bayt sub(const Bayt& a, const Bayt& b);
+	Bayt add(const Bayt& a, const Bayt& b);
+	Bayt div(const Bayt& a, const Bayt& b);
+	Bayt mul(const Bayt& a, const Bayt& b);
 }
