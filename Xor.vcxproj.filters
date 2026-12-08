@@ -30,6 +30,9 @@
     <ClCompile Include="src\Origin\Origem.cpp">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
+    <ClCompile Include="src\Origin\CPU\ALU.cpp">
+      <Filter>Arquivos de Origem\CPU</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Header\Bayt.h">
@@ -37,6 +40,9 @@
     </ClInclude>
     <ClInclude Include="src\Header\Bte.h">
       <Filter>Arquivos de Cabeçalho</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Header\CPU\ALU.h">
+      <Filter>Arquivos de Cabeçalho\CPU</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
