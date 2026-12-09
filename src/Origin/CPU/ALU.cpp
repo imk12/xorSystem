@@ -1,6 +1,7 @@
 #include <ALU.h>
 #include <Bte.h>
 #include<iostream>
+#include <utility>
 
 Bayt ALU::add(const Bayt& a, const Bayt& b) {
 	Bayt result;
@@ -55,14 +56,14 @@ Bayt ALU::add(const Bayt& a, const Bayt& b) {
 	return result;
 }
 
-Bayt ALU::sub(const Bayt& a, const Bayt& b) {
+std::pair<Bayt,bool> ALU::sub(const Bayt& a, const Bayt& b) {
 
 	bool borrow = false;
 	Bayt result;
 
 	if (a.get().size() != b.get().size()) {
 		std::cout << "São de tamanhos diferentes";
-		return result;
+		return {result, borrow};
 	}
 
 	//eu pego da esquerda?
@@ -113,6 +114,28 @@ Bayt ALU::sub(const Bayt& a, const Bayt& b) {
 			continue;
 		}
 
+	}
+
+	return {result, borrow};
+}
+
+
+Bayt ALU::mul(const Bayt& a, const Bayt& b) {
+	short shift{};
+	Bayt result;
+
+	for (short i = b.get().size() - 1;i >= 0;i--) {
+		bool isActive = b.get().at(i).get();
+		if (!isActive) {
+			shift++;
+			continue;
+		}
+
+		Bayt copy = a;
+		copy.shiftLeft(shift);
+
+		result = add(copy, result);
+		shift++;
 	}
 
 	return result;
