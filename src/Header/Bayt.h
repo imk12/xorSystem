@@ -11,6 +11,8 @@ public:
 	void add();
 	void set(unsigned short offset, bool state);
 	const baytS& get() const;
+	void shiftLeft(const short offset);
+	void shiftRight(const short offset);
 
 	Bayt();
 

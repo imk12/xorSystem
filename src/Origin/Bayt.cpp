@@ -38,3 +38,53 @@ void Bayt::set(unsigned short offset, bool state) {
 	bte.set(state);
 }
 
+
+void Bayt::shiftLeft(const short offset) {
+	short currentOffset = offset;
+	short startPoint = (bayt.size() - 1) - offset;
+
+	baytS copy = bayt;
+
+	//Percorre de trás para frente aplicando offset
+	for (short i = bayt.size() - 1;i >= 0; i--) {
+		if (currentOffset) {
+			set(i, false);
+			currentOffset--;
+		}
+		else {
+			break;
+		}
+	}
+
+	//Itera da direita para esquerda copiando os numeros no bayt verdadeiro começando do index 0 da cópia
+	short currentIndex = bayt.size() - 1;
+	for (short i = startPoint;i>= 0;i--) {
+		set(i, copy.at(currentIndex).get());
+		currentIndex--;
+	}
+}
+
+void Bayt::shiftRight(const short offset) {
+	short currentOffset = offset;
+	short startPoint = offset;
+
+	baytS copy = bayt;
+
+	//Percorre de trás para frente aplicando offset
+	for (short i = 0; i < bayt.size(); i++) {
+		if (currentOffset) {
+			set(i, false);
+			currentOffset--;
+		}
+		else {
+			break;
+		}
+	}
+
+	//Itera da direita para esquerda copiando os numeros no bayt verdadeiro começando do index 0 da cópia
+	short currentIndex{};
+	for (short i = startPoint;i < bayt.size();i++) {
+		set(i, copy.at(currentIndex).get());
+		currentIndex++;
+	}
+}
