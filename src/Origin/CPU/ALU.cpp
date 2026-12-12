@@ -2,6 +2,7 @@
 #include <Bte.h>
 #include<iostream>
 #include <utility>
+#include <array>
 
 Bayt ALU::add(const Bayt& a, const Bayt& b) {
 	Bayt result;
@@ -59,12 +60,14 @@ Bayt ALU::add(const Bayt& a, const Bayt& b) {
 std::pair<Bayt,bool> ALU::sub(const Bayt& a, const Bayt& b) {
 
 	bool borrow = false;
-	Bayt result;
 
 	if (a.get().size() != b.get().size()) {
 		std::cout << "São de tamanhos diferentes";
-		return {result, borrow};
+		return {Bayt(), borrow};
 	}
+
+	
+	Bayt result(a.get().size() - 8);
 
 	//eu pego da esquerda?
 
@@ -139,4 +142,40 @@ Bayt ALU::mul(const Bayt& a, const Bayt& b) {
 	}
 
 	return result;
+}
+
+//a = dividendo
+//b = divisor
+Bayt ALU::div(const Bayt& a, const Bayt& b) {
+
+	//A: Parcial
+	Bayt partial(1);
+
+	//B Dividendo/Quosciente
+	Bayt dividend = a;
+
+	Bayt newD(1);
+
+	for (int i = 0; i < b.get().size(); i++) {
+		newD.set(i + 1, b.get().at(i).get());
+	}
+
+
+	for (int i{}; i < dividend.get().size(); i++) {
+		bool value = dividend.get().at(0).get();
+		dividend.shiftLeft(1);
+		partial.shiftLeft(1);
+		partial.set(partial.get().size() - 1,value);
+
+		//Faz a subtração
+		//Caso borrow
+		auto [result, borrow] = sub(partial, newD);
+
+		if (!borrow) {
+			partial = result;
+			dividend.set(dividend.get().size() - 1, true);
+		}
+	}
+
+	return dividend;
 }
