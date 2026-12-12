@@ -14,6 +14,11 @@ public:
 	void shiftLeft(const short offset);
 	void shiftRight(const short offset);
 
+	size_t size() const;
+
+	const Bte& getBte(const unsigned int index) const;
+	
+
 	Bayt();
 	Bayt(int extra);
 

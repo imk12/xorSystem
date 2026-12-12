@@ -11,6 +11,20 @@ const baytS& Bayt::get() const {
 	return bayt;
 }
 
+const Bte& Bayt::getBte(const unsigned int index) const {
+	if (index > bayt.size() - 1) {
+		std::cout << "Index maior que tamanho";
+		return Bte();
+	}
+
+	return bayt.at(index);
+}
+
+size_t Bayt::size() const {
+	return bayt.size();
+}
+
+
 void Bayt::add() {
 	for (auto i = bayt.rbegin(); i != bayt.rend(); i++) {
 		Bte& bte = *i;
