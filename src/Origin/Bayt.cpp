@@ -2,11 +2,10 @@
 #include <Bayt.h>
 #include <array>
 #include <iostream>
+#include <vector>
 
-using std::array;
-using baytS = array<Bte, 8>;
-
-Bayt::Bayt() {}
+using std::vector;
+using baytS = vector<Bte>;
 
 const baytS& Bayt::get() const {
 	return bayt;
@@ -28,7 +27,7 @@ void Bayt::add() {
 }
 
 void Bayt::set(unsigned short offset, bool state) {
-	if (offset > 7) {
+	if (offset > bayt.size() - 1) {
 		std::cout << "Offset maior que tamanho esperado";
 		return;
 	}
@@ -88,3 +87,6 @@ void Bayt::shiftRight(const short offset) {
 		currentIndex++;
 	}
 }
+
+Bayt::Bayt() : bayt(defaultSize) {}
+Bayt::Bayt(int extra) : bayt(defaultSize + extra) {}

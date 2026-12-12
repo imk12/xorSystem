@@ -1,10 +1,10 @@
 #pragma once
 
-#include<array>
 #include<Bte.h>
+#include <vector>
 
-using std::array;
-using baytS = array<Bte, 8>;
+using std::vector;
+using baytS = vector<Bte>;
 
 class Bayt {
 public:
@@ -15,7 +15,9 @@ public:
 	void shiftRight(const short offset);
 
 	Bayt();
+	Bayt(int extra);
 
 private:
+	static constexpr int defaultSize = 8;
 	baytS bayt;
 };
