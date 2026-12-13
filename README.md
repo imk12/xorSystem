@@ -1,2 +1,64 @@
 # xorSystem
 Simula um computador virtual com sistemas proprios.
+
+# v0.1.0
+
+Implementei uma classe chamada ALU, ela permite fazermos contas matemáticas com os bte e bayt.
+
+Ela oferece:
+1. Soma
+2. Subtração
+3. Multiplicação
+4. Divisão
+
+Esta versão também incorporou algumas adições a Bayt e Bte.
+
+## Bte
+
+A classe bte sofreu algumas alterações, sendo elas a principal uma nova função.
+
+Essa função permite a modificação direta do valor do bte.
+
+## Bayt
+
+A classe bayt foi a mais afetada por mudanças, foram adicionadas 5 novas funções e um construtor novo.
+
+#### Funções
+
+1. ***set***
+>Define um estado direto no bte
+2. ***shiftLeft***
+>Move todos os bte para a esquerda
+3. ***shiftRight***
+>Move todos os bte para a direita
+4. ***size***
+>Retorna o tamanho do bayt (retorna a quantidade de valores)
+5. ***getBte***
+>Retorna um bte específico
+#### Construtores
+
+1. Bayt(int extra)
+>Permite criar um bayt com bte extra
+
+## ALU
+
+Essa classe é responsável por contas aritméticas, ela permite resolver problemas matemáticos por meio de bte
+
+Ela segue com 4 funções
+
+#### Funções
+
+1. add
+>Implementa adição
+2. sub
+>Implementa subtração
+3. div
+>Implementa divisão
+4. mul
+>Implementa multiplicação
+
+## Avisos
+
+1. Ainda não é usado número negativo e não há suporte para isso.
+>Futuramente pretendo implementar algo assim.
+2. Todas as contas de ALU precisam dos 2 bayt serem do mesmo tamanho.

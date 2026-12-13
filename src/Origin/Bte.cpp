@@ -9,3 +9,7 @@ const bool& Bte::get() const {
 void Bte::add() {
 	bte = (bte + 1) % 2;
 }
+
+void Bte::set(bool state) {
+	bte = state;
+}

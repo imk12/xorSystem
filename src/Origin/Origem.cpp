@@ -2,6 +2,7 @@
 #include <Bayt.h>
 #include <iostream>
 #include<string>
+#include <ALU.h>
 
 using std::cout;
 using std::string;
@@ -25,18 +26,16 @@ string convertBaytToBte(const Bayt& base) {
 
 int main() {
 
-	Bayt bayt;
+	Bayt baytA;
+	baytA.set(7, true);
+	baytA.shiftLeft(2);
 
 
-	bayt.add();
-	cout << convertBaytToBte(bayt);
+	Bayt baytB;
+	baytB.set(7, true);
+	baytB.shiftLeft(1);
 
-	bayt.add();
-	cout << convertBaytToBte(bayt);
-	bayt.add();
-	cout << convertBaytToBte(bayt);
-	bayt.add();
-	cout << convertBaytToBte(bayt);
+	cout << convertBaytToBte(ALU::add(baytA, baytB));
 
 
 	return 0;
