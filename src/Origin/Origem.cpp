@@ -28,27 +28,14 @@ int main() {
 
 	Bayt baytA;
 	baytA.set(7, true);
-	baytA.set(6, true);
-	baytA.set(5, false);
-	baytA.set(4, true);
+	baytA.shiftLeft(2);
 
 
 	Bayt baytB;
-	baytB.set(7, false);
-	baytB.set(6, true);
-	baytB.set(5, false);
-	baytB.set(4, false);
+	baytB.set(7, true);
+	baytB.shiftLeft(1);
 
-
-
-	cout << convertBaytToBte(baytA);
-	cout << convertBaytToBte(baytB);
-
-
-	Bayt result = ALU::sub(baytA, baytB);
-
-	cout << convertBaytToBte(result);
-	
+	cout << convertBaytToBte(ALU::add(baytA, baytB));
 
 
 	return 0;
