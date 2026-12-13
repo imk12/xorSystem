@@ -43,7 +43,6 @@ Bayt ALU::add(const Bayt& a, const Bayt& b) {
 
 		if (carry) {
 			result.set(i, false);
-			carry = false;
 			continue;
 		}
 
