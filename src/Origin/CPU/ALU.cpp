@@ -7,14 +7,14 @@
 //Soma Bayt
 //Retorna o resultado da soma
 Bayt ALU::add(const Bayt& a, const Bayt& b) {
-
-	Bayt result;
-	bool carry = 0;
-
 	if (a.size() != b.size()) {
 		std::cout << "São de tamanhos diferentes";
-		return result;
+		return Bayt();
 	}
+
+	Bayt result(a.size() - 8);
+	bool carry = 0;
+
 
 	//Itera por bte dos dois bayt somando
 	for (int i = (a.size() - 1);i >= 0;i--) {
