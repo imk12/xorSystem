@@ -19,6 +19,12 @@
     <Filter Include="Arquivos de Origem\CPU">
       <UniqueIdentifier>{87d67be3-5da0-40a6-a351-dc1c9d5cb502}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Arquivos de Cabeçalho\CPU\Registers">
+      <UniqueIdentifier>{29730ef7-0ae8-4759-a049-db2616baa6f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Arquivos de Origem\CPU\Registers">
+      <UniqueIdentifier>{38c20d39-3ad0-4291-b699-cbea2d1a1f28}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\Origin\Bayt.cpp">
@@ -33,6 +39,18 @@
     <ClCompile Include="src\Origin\CPU\ALU.cpp">
       <Filter>Arquivos de Origem\CPU</Filter>
     </ClCompile>
+    <ClCompile Include="src\Origin\CPU\Registers\BaseRegister.cpp">
+      <Filter>Arquivos de Origem\CPU\Registers</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Origin\CPU\Registers\InstructionRegister.cpp">
+      <Filter>Arquivos de Origem\CPU\Registers</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Origin\CPU\Registers\FlagRegister.cpp">
+      <Filter>Arquivos de Origem\CPU\Registers</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Origin\CPU\Registers\ProgramCounter.cpp">
+      <Filter>Arquivos de Origem\CPU\Registers</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Header\Bayt.h">
@@ -43,6 +61,18 @@
     </ClInclude>
     <ClInclude Include="src\Header\CPU\ALU.h">
       <Filter>Arquivos de Cabeçalho\CPU</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Header\CPU\Registers\BaseRegister.h">
+      <Filter>Arquivos de Cabeçalho\CPU\Registers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Header\CPU\Registers\InstructionRegister.h">
+      <Filter>Arquivos de Cabeçalho\CPU\Registers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Header\CPU\Registers\FlagRegister.h">
+      <Filter>Arquivos de Cabeçalho\CPU\Registers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Header\CPU\Registers\ProgramCounter.h">
+      <Filter>Arquivos de Cabeçalho\CPU\Registers</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
