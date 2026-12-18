@@ -3,6 +3,11 @@
 #include <iostream>
 #include<string>
 #include <ALU.h>
+#include <BaseRegister.h>
+#include <InstructionRegister.h>
+#include <FlagRegister.h>
+#include <array>
+#include <ProgramCounter.h>
 
 using std::cout;
 using std::string;
@@ -25,18 +30,15 @@ string convertBaytToBte(const Bayt& base) {
 }
 
 int main() {
+	//Simula uma memoria ram em pequena escala
 
-	Bayt baytA;
-	baytA.set(7, true);
-	baytA.shiftLeft(2);
+	std::array<Bayt,256> ram;
 
+	ProgramCounter PC;
 
-	Bayt baytB;
-	baytB.set(7, true);
-	baytB.shiftLeft(1);
+	PC.set(0);
 
-	cout << convertBaytToBte(ALU::add(baytA, baytB));
-
+	cout << convertBaytToBte(PC.get());
 
 	return 0;
 }

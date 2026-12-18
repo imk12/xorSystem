@@ -1,6 +1,85 @@
 # xorSystem
 Simula um computador virtual com sistemas proprios.
 
+# v0.2.0
+
+Implementa um novo componente. Registradores
+
+Ela permite o armazenamento de informações
+
+ela oferece esses registradores:
+
+1. BaseRegister
+2. FlagRegister
+3. InstructionRegister
+4. ProgramCounter
+
+## BaseRegister
+Registrador generico
+
+### Funções
+
+1. ***get***
+
+Permite obter o valor armazenado
+
+2. ***set***
+
+Permite alterar o valor
+
+## FlagRegister
+
+Armazena flags, tem espaço para 8 flags diferentes, atualmente só uma é usada.
+
+Alem disso, disponibiliza um enum das flags registradas para facilitar a localização.
+
+### Funções
+
+***get***
+Obtem as flags em bayt
+
+***get(i)***
+Devolve a flag especifica
+
+***set***
+define o valor de uma flag
+
+
+## InstructionRegister
+
+Armazena a instrução atual. Usa endereço
+
+### Funções
+
+***getOperand***
+Retorna o operando
+
+***getOpcode***
+Retornoa o opcode
+
+***setOpcode***
+Define um opcode
+
+***setOperand***
+Define um operando	
+
+***set***
+Define operand e opcode
+
+
+## ProgramCounter
+
+A proxima instrução a ser executada
+
+### Funções
+
+***get***
+retorna o endereço da proxima instrução
+
+***set***
+define a proxima instrução
+
+
 # v0.1.0
 
 Implementei uma classe chamada ALU, ela permite fazermos contas matemáticas com os bte e bayt.
