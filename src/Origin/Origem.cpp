@@ -8,6 +8,7 @@
 #include <FlagRegister.h>
 #include <array>
 #include <ProgramCounter.h>
+#include <Decoder.h>
 
 using std::cout;
 using std::string;
@@ -30,15 +31,25 @@ string convertBaytToBte(const Bayt& base) {
 }
 
 int main() {
-	//Simula uma memoria ram em pequena escala
 
-	std::array<Bayt,256> ram;
+	Bayt a;
+	a.set(5, true);
 
-	ProgramCounter PC;
+	Bayt o1;
+	o1.set(6, true);
 
-	PC.set(0);
+	Bayt o2;
+	o2.set(6, true);
 
-	cout << convertBaytToBte(PC.get());
+	Decoder decoder;
+
+	std::vector<Bayt> values{
+		a,
+		o1,
+		o2
+	};
+
+	decoder.decode(values);
 
 	return 0;
-}
+};
