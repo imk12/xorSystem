@@ -51,6 +51,9 @@
     <ClCompile Include="src\Origin\CPU\Registers\ProgramCounter.cpp">
       <Filter>Arquivos de Origem\CPU\Registers</Filter>
     </ClCompile>
+    <ClCompile Include="src\Origin\CPU\Decoder.cpp">
+      <Filter>Arquivos de Origem\CPU</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Header\Bayt.h">
@@ -73,6 +76,9 @@
     </ClInclude>
     <ClInclude Include="src\Header\CPU\Registers\ProgramCounter.h">
       <Filter>Arquivos de Cabeçalho\CPU\Registers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Header\CPU\Decoder.h">
+      <Filter>Arquivos de Cabeçalho\CPU</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
