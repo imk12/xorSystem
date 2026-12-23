@@ -12,14 +12,12 @@ enum class Opcode {
 struct DecoderInstruction
 {
 	Opcode opcode;
-	std::vector<Bayt> operands;
 };
 
 class Decoder {
 public:
-	DecoderInstruction decode(std::vector<Bayt> values);
+	DecoderInstruction decode(Bayt opcode);
 	
 private:
 	int convertToDecimal(Bayt a);
-	void setOperands(DecoderInstruction& di, std::vector<Bayt>& values);
 };
