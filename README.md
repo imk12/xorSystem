@@ -1,6 +1,16 @@
 # xorSystem
 Simula um computador virtual com sistemas proprios.
 
+# v0.3.0
+Implementa um novo componente. Decoder
+
+Permite decodificar o valor passo e interpretar o sinal
+
+disponibiliza uma unica função:
+
+1. decode
+que permite a decodificação.
+
 # v0.2.0
 
 Implementa um novo componente. Registradores
