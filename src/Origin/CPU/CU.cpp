@@ -40,7 +40,7 @@ void CU::execute(Instruction instruction) {
 		catch (const IndexOutRange& e) {
 			std::cout << e.what() << std::endl;
 		}
-		catch (const IndexOutRange& e) {
+		catch (const SizeMismatch& e) {
 			std::cout << e.what() << std::endl;
 		}
 
@@ -75,7 +75,7 @@ void CU::execute(Instruction instruction) {
 		catch (const IndexOutRange& e) {
 			std::cout << e.what() << std::endl;
 		}
-		catch (const IndexOutRange& e) {
+		catch (const SizeMismatch& e) {
 			std::cout << e.what() << std::endl;
 		}
 
@@ -111,7 +111,7 @@ void CU::execute(Instruction instruction) {
 		catch (const IndexOutRange& e) {
 			std::cout << e.what() << std::endl;
 		}
-		catch (const IndexOutRange& e) {
+		catch (const SizeMismatch& e) {
 			std::cout << e.what() << std::endl;
 		}
 
@@ -146,7 +146,7 @@ void CU::execute(Instruction instruction) {
 		catch (const IndexOutRange& e) {
 			std::cout << e.what() << std::endl;
 		}
-		catch (const IndexOutRange& e) {
+		catch (const SizeMismatch& e) {
 			std::cout << e.what() << std::endl;
 		}
 

@@ -18,7 +18,6 @@ struct DecoderInstruction
 class Decoder {
 public:
 	DecoderInstruction decode(Bayt opcode);
-	
 private:
 	int convertToDecimal(Bayt a);
 };

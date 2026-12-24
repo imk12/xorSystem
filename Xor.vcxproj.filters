@@ -98,5 +98,11 @@
     <ClInclude Include="src\Header\Exception\SizeMismatch.h">
       <Filter>Arquivos de Cabeçalho\Exception</Filter>
     </ClInclude>
+    <ClInclude Include="src\Header\Exception\IndexOutRange.h">
+      <Filter>Arquivos de Cabeçalho\Exception</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Header\Exception\MissingParam.h">
+      <Filter>Arquivos de Cabeçalho\Exception</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
