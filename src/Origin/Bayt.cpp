@@ -3,6 +3,7 @@
 #include <array>
 #include <iostream>
 #include <vector>
+#include <IndexOutRange.h>
 
 using std::vector;
 using baytS = vector<Bte>;
@@ -13,7 +14,7 @@ const baytS& Bayt::get() const {
 
 const Bte& Bayt::getBte(const unsigned int index) const {
 	if (index > bayt.size() - 1) {
-		std::cout << "Index maior que tamanho";
+		throw IndexOutRange();
 		return Bte();
 	}
 
@@ -42,7 +43,7 @@ void Bayt::add() {
 
 void Bayt::set(unsigned short offset, bool state) {
 	if (offset > bayt.size() - 1) {
-		std::cout << "Offset maior que tamanho esperado";
+		throw IndexOutRange();
 		return;
 	}
 
