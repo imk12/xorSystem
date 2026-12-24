@@ -6,6 +6,7 @@
 #include <IndexOutRange.h>
 #include <SizeMismatch.h>
 #include <iostream>
+#include <utility>
 
 //Atualmente não tem fetch ou nada do tipo, ele só faz calculos
 void CU::execute(Instruction instruction) {
@@ -70,7 +71,8 @@ void CU::execute(Instruction instruction) {
 		//Tenta fazer o calculo
 
 		try {
-			alu.add(instruction.operandOne.value(), instruction.operandTwo.value());
+			std::pair<Bayt,bool> result = alu.sub(instruction.operandOne.value(), instruction.operandTwo.value());
+			FR.set(Flag::CF, result.second);
 		}
 		catch (const IndexOutRange& e) {
 			std::cout << e.what() << std::endl;
@@ -106,7 +108,7 @@ void CU::execute(Instruction instruction) {
 		//Tenta fazer o calculo
 
 		try {
-			alu.add(instruction.operandOne.value(), instruction.operandTwo.value());
+			alu.div(instruction.operandOne.value(), instruction.operandTwo.value());
 		}
 		catch (const IndexOutRange& e) {
 			std::cout << e.what() << std::endl;
@@ -141,7 +143,7 @@ void CU::execute(Instruction instruction) {
 		//Tenta fazer o calculo
 
 		try {
-			alu.add(instruction.operandOne.value(), instruction.operandTwo.value());
+			alu.mul(instruction.operandOne.value(), instruction.operandTwo.value());
 		}
 		catch (const IndexOutRange& e) {
 			std::cout << e.what() << std::endl;
