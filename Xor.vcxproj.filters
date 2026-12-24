@@ -25,15 +25,18 @@
     <Filter Include="Arquivos de Origem\CPU\Registers">
       <UniqueIdentifier>{38c20d39-3ad0-4291-b699-cbea2d1a1f28}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Arquivos de Cabeçalho\Exception">
+      <UniqueIdentifier>{255b7cf7-4b8f-447b-bf1e-855b3d8c26dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Arquivos de Origem\Exception">
+      <UniqueIdentifier>{ef710063-bddb-4754-9b99-4ee2419d9202}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\Origin\Bayt.cpp">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
     <ClCompile Include="src\Origin\Bte.cpp">
-      <Filter>Arquivos de Origem</Filter>
-    </ClCompile>
-    <ClCompile Include="src\Origin\Origem.cpp">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
     <ClCompile Include="src\Origin\CPU\ALU.cpp">
@@ -53,6 +56,12 @@
     </ClCompile>
     <ClCompile Include="src\Origin\CPU\Decoder.cpp">
       <Filter>Arquivos de Origem\CPU</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Origin\CPU\CU.cpp">
+      <Filter>Arquivos de Origem\CPU</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Origin\CPU\Test.cpp">
+      <Filter>Arquivos de Origem</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -79,6 +88,15 @@
     </ClInclude>
     <ClInclude Include="src\Header\CPU\Decoder.h">
       <Filter>Arquivos de Cabeçalho\CPU</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Header\CPU\Instruction.h">
+      <Filter>Arquivos de Cabeçalho</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Header\CPU\CU.h">
+      <Filter>Arquivos de Cabeçalho\CPU</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Header\Exception\SizeMismatch.h">
+      <Filter>Arquivos de Cabeçalho\Exception</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
