@@ -1,6 +1,7 @@
 #include <BaseRegister.h>
 #include <Bayt.h>
 
+
 const Bayt& BaseRegister::get() const {
 	return value;
 }
