@@ -3,16 +3,20 @@
 #include<iostream>
 #include <utility>
 #include <array>
+#include <FlagRegister.h>
+#include <SizeMismatch.h>
 
 //Soma Bayt
 //Retorna o resultado da soma
 Bayt ALU::add(const Bayt& a, const Bayt& b) {
+	//Se os tamanhos forem diferentes
 	if (a.size() != b.size()) {
-		std::cout << "São de tamanhos diferentes";
-		return Bayt();
+		throw SizeMismatch(a.size(), b.size());
 	}
 
+	//Resultado da soma
 	Bayt result(a.size() - 8);
+	//Carry
 	bool carry = 0;
 
 
@@ -56,9 +60,9 @@ std::pair<Bayt,bool> ALU::sub(const Bayt& a, const Bayt& b) {
 
 	bool borrow = false;
 
+
 	if (a.size() != b.size()) {
-		std::cout << "São de tamanhos diferentes";
-		return {Bayt(), borrow};
+		throw SizeMismatch(a.size(), b.size());
 	}
 
 	
